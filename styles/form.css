@@ -79,3 +79,13 @@ input[type="submit"]:hover {
     background-color: var(--primary);
     color: #ffffff;
 }
+
+@media (min-width: 700px) {
+    main {
+        padding: 2rem;
+    }
+
+    fieldset {
+        padding: 1.5rem;
+    }
+}

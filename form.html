@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Product review form where users rate and review a product they have installed.">
+    <meta name="author" content="James Junior">
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/form.js" defer></script>
+    <title>Product Review Form</title>
+</head>
+<body>
+    <header>
+        <h1>Product Review</h1>
+    </header>
+    <main>
+        <form action="review.html" method="get">
+            <label for="product">Product Name</label>
+            <select id="product" name="product" required>
+                <option value="" disabled selected>Select a Product ...</option>
+            </select>
+
+            <fieldset>
+                <legend>Overall Rating</legend>
+                <input type="radio" id="rating1" name="rating" value="1" required>
+                <label for="rating1">1 ☆</label>
+                <input type="radio" id="rating2" name="rating" value="2" required>
+                <label for="rating2">2 ☆☆</label>
+                <input type="radio" id="rating3" name="rating" value="3" required>
+                <label for="rating3">3 ☆☆☆</label>
+                <input type="radio" id="rating4" name="rating" value="4" required>
+                <label for="rating4">4 ☆☆☆☆</label>
+                <input type="radio" id="rating5" name="rating" value="5" required>
+                <label for="rating5">5 ☆☆☆☆☆</label>
+            </fieldset>
+            <label for="installdate">Date of Installation</label>
+            <input type="date" id="installdate" name="installdate" required>
+            <fieldset>
+                <legend>Useful Features</legend>
+                <input type="checkbox" id="feature1" name="features" value="durability">
+                <label for="feature1">Durability</label>
+                <input type="checkbox" id="feature2" name="features" value="easeofuse">
+                <label for="feature2">Ease of Use</label>
+                <input type="checkbox" id="feature3" name="features" value="performance">
+                <label for="feature3">Performance</label>
+            </fieldset>
+            <label for="review">Written Review</label>
+            <textarea id="review" name="review" rows="5"></textarea>
+            <label for="username">User Name</label>
+            <input type="text" id="username" name="username">
+            <input type="submit" value="Submit Review">
+        </form>
+    </main>
+    <footer>
+        <p>&copy; <span id="currentyear"></span> James Junior | Ghana</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>

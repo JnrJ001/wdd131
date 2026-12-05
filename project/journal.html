@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="SMC LAB teaches Smart Money Concepts forex trading to beginners with clear lessons, a trade journal, and a mentorship sign-up form.">
+    <meta name="author" content="James Junior">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/smclab.css">
+    <script src="scripts/smclab.js" defer></script>
+    <script src="scripts/journal.js" defer></script>
+    <title>SMC LAB | Journal</title>
+</head>
+
+<body>
+    <header>
+        <img src="images/smc_lab_logo.webp" alt="SMC LAB logo" width="707" height="353">
+        <button id="menu" aria-label="Toggle menu">☰</button>
+        <nav id="navmenu">
+            <a href="index.html">HOME</a>
+            <a href="concepts.html">CONCEPTS</a>
+            <a href="journal.html">JOURNAL</a>
+        </nav>
+    </header>
+    <main>
+        <main>
+            <h1>Trade Journal</h1>
+            <section id="howItWorks">
+                <h2>How the Journal Works</h2>
+                <ol>
+                    <li>Fill in the form and click Save Trade. For risk to reward, enter the number after the colon, so 3 means 1:3.
+                    </li>
+                    <li>A win counts as your risk to reward, a loss counts as -1R, and a breakeven counts as 0. The stats box adds
+                        them up.</li>
+                    <li>Your trades are saved in this browser only. Nothing is sent to a server, and they stay when you refresh the
+                        page.</li>
+                    <li>If you trade on MT5, you can import its HTML report to see a summary and compare it with your journal.
+                        Nothing is uploaded, and the page reads the file on your device.</li>
+                </ol>
+            </section>
+            <form id="journalForm">
+                <label for="pair">Pair</label>
+                <input type="text" id="pair" name="pair" placeholder="EURUSD" required>
+        
+                <label for="tradeDate">Date</label>
+                <input type="date" id="tradeDate" name="tradeDate" required>
+        
+                <fieldset>
+                    <legend>Direction</legend>
+                    <span>
+                        <input type="radio" id="buy" name="direction" value="buy" required>
+                        <label for="buy">Buy</label>
+                    </span>
+                    <span>
+                        <input type="radio" id="sell" name="direction" value="sell" required>
+                        <label for="sell">Sell</label>
+                    </span>
+                </fieldset>
+        
+                <label for="result">Result</label>
+                <select id="result" name="result" required>
+                    <option value="" disabled selected>Select a result ...</option>
+                    <option value="win">Win</option>
+                    <option value="loss">Loss</option>
+                    <option value="breakeven">Breakeven</option>
+                </select>
+        
+                <label for="rr">Risk to reward (1:?)</label>
+                <input type="number" id="rr" name="rr" step="0.1" min="0.1" placeholder="3" required>
+        
+                <label for="reason">Entry reasoning</label>
+                <textarea id="reason" name="reason" rows="4" required></textarea>
+        
+                <input type="submit" value="Save Trade">
+            </form>
+            <section id="importSection">
+                <h2>Import MT5 Report</h2>
+                <label for="reportFile">Choose your MT5 report file (.html)</label>
+                <input type="file" id="reportFile" accept=".html">
+                <p id="importMessage"></p>
+                <div id="reportPanel"></div>
+            </section>
+            <section id="stats"></section>
+            <section id="entries"></section>
+        </main>
+    </main>
+    <footer>
+        <p>&copy; <span id="currentyear"></span> James Junior | Ghana</p>
+        <p id="lastModified"></p>
+        <p><a href="references.html">References</a></p>
+    </footer>
+</body>
+
+</html>

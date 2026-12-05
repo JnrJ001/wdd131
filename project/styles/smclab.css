@@ -1,0 +1,326 @@
+:root {
+    --navy: #00205b;
+    --gold: #d49a00;
+    --white: #ffffff;
+    --light-gray: #f4f4f4;
+    --font-primary: 'Montserrat';
+    --font-heading: 'Anton';
+}
+
+body {
+    font-family: var(--font-primary), sans-serif;
+    color: var(--navy);
+    background-color: var(--white);
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-heading), sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    line-height: 1.2;
+}
+
+h1 {
+    text-align: center;
+}
+
+header {
+    background-color: var(--navy);
+    padding: 1rem;
+    position: relative;
+}
+
+header img {
+    max-width: 200px;
+    background-color: var(--white);
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+}
+
+#menu {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: var(--white);
+    cursor: pointer;
+}
+
+nav {
+    display: none;
+    flex-direction: column;
+}
+
+nav.open {
+    display: flex;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    padding: 0.5rem 0;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+footer {
+    background-color: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 1rem;
+}
+
+footer a {
+    color: var(--gold);
+}
+
+#filters {
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+#filters button {
+    background-color: var(--navy);
+    color: var(--white);
+    border: 2px solid var(--navy);
+    border-radius: 8px;
+    padding: 0.6rem 1.25rem;
+    font-family: var(--font-primary), sans-serif;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#filters button:hover,
+#filters button:focus {
+    background-color: var(--gold);
+    border-color: var(--gold);
+    color: var(--navy);
+}
+
+#lessons {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.lesson-card {
+    background-color: var(--light-gray);
+    border-left: 4px solid var(--gold);
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+.lesson-card h2 {
+    margin-top: 0;
+}
+
+.meta {
+    font-weight: bold;
+    letter-spacing: 0.05em;
+}
+
+#journalForm {
+    display: grid;
+    gap: 1rem;
+    max-width: 600px;
+    margin: 0 auto 2rem;
+}
+
+#journalForm label {
+    font-weight: bold;
+}
+
+#journalForm input[type="text"],
+#journalForm input[type="date"],
+#journalForm input[type="number"],
+#journalForm select,
+#journalForm textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.5rem;
+    margin-top: 0.25rem;
+    font-size: 1rem;
+    font-family: var(--font-primary), sans-serif;
+}
+
+fieldset {
+    border: 2px solid var(--navy);
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+fieldset span {
+    display: inline-block;
+    white-space: nowrap;
+    margin-right: 1rem;
+}
+
+fieldset label {
+    font-weight: normal;
+}
+
+#journalForm input[type="submit"],
+.trade-card button {
+    background-color: var(--gold);
+    color: var(--navy);
+    border: none;
+    border-radius: 8px;
+    padding: 0.75rem 1.25rem;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#journalForm input[type="submit"]:hover,
+.trade-card button:hover {
+    background-color: var(--navy);
+    color: var(--white);
+}
+
+#stats {
+    background-color: var(--navy);
+    color: var(--white);
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+#stats h2 {
+    margin-top: 0;
+}
+
+.trade-card {
+    background-color: var(--light-gray);
+    border-left: 4px solid var(--gold);
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.trade-card h3 {
+    margin-top: 0;
+}
+
+#importSection {
+    max-width: 600px;
+    margin: 0 auto 2rem;
+}
+
+#importSection label {
+    font-weight: bold;
+}
+
+#importSection input[type="file"] {
+    display: block;
+    margin-top: 0.5rem;
+}
+
+#reportPanel {
+    background-color: var(--light-gray);
+    border-left: 4px solid var(--gold);
+    border-radius: 8px;
+    padding: 1rem;
+    margin-top: 1rem;
+}
+
+#reportPanel:empty {
+    display: none;
+}
+
+.notice {
+    font-weight: bold;
+}
+
+main>section {
+    margin-bottom: 2rem;
+}
+
+.tracks {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+main a {
+    color: var(--navy);
+    font-weight: bold;
+}
+
+.chart-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.chart-grid figure {
+    margin: 0;
+    background-color: var(--light-gray);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.chart-grid figcaption {
+    font-weight: bold;
+    margin-top: 0.5rem;
+}
+
+#howItWorks {
+    max-width: 600px;
+    margin: 0 auto 2rem;
+    background-color: var(--light-gray);
+    border-left: 4px solid var(--gold);
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+#howItWorks h2 {
+    margin-top: 0;
+}
+
+@media (min-width: 900px) {
+    #menu {
+        display: none;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: row;
+        gap: 1.5rem;
+    }
+
+   #lessons {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .tracks {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .chart-grid {
+         grid-template-columns: 1fr 1fr;
+    }
+}
